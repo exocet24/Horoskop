@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — Horoskop</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, 'Inter', system-ui, sans-serif;
+  background: #0a0a12; color: #e8e8f0;
+  line-height: 1.7; padding: 2rem 1.25rem 4rem;
+}
+.container { max-width: 720px; margin: 0 auto; }
+.logo {
+  font-size: 1.8rem; font-weight: 900; letter-spacing: -.03em;
+  background: linear-gradient(135deg, #7c3aed, #c026d3, #f59e0b);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; margin-bottom: .25rem;
+}
+.lang-toggle {
+  display: flex; gap: .5rem; margin: 1.5rem 0 2.5rem;
+}
+.lang-btn {
+  padding: .35rem 1rem; border-radius: 100px; font-size: .85rem;
+  font-weight: 600; cursor: pointer; border: 1px solid #2a2a4a;
+  background: #12121e; color: #8888aa; transition: all .15s;
+}
+.lang-btn.active { background: #7c3aed; border-color: #7c3aed; color: #fff; }
+.section { margin-bottom: 2rem; }
+h1 { font-size: 1.5rem; font-weight: 800; margin-bottom: .5rem; color: #e8e8f0; }
+h2 {
+  font-size: 1rem; font-weight: 700; color: #7c3aed;
+  text-transform: uppercase; letter-spacing: .07em;
+  margin-bottom: .75rem; margin-top: 2rem;
+}
+p { color: #c8c8d8; margin-bottom: .75rem; font-size: .95rem; }
+ul { color: #c8c8d8; font-size: .95rem; padding-left: 1.25rem; margin-bottom: .75rem; }
+li { margin-bottom: .35rem; }
+.highlight {
+  background: #7c3aed15; border: 1px solid #7c3aed40;
+  border-radius: .75rem; padding: .875rem 1rem;
+  color: #c8c8d8; font-size: .9rem; margin: 1rem 0;
+}
+.contact a { color: #7c3aed; }
+.updated { font-size: .8rem; color: #555570; margin-top: 3rem; text-align: center; }
+hr { border: none; border-top: 1px solid #1a1a2e; margin: 3rem 0; }
+
+/* Language sections */
+.fr-content, .en-content { display: none; }
+.fr-content.active, .en-content.active { display: block; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="logo">Horoskop</div>
+  <p style="color:#8888aa;font-size:.85rem;">Konstruct × Atelier</p>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('fr')">Français</button>
+    <button class="lang-btn" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ══════════ FRANÇAIS ══════════ -->
+  <div class="fr-content active">
+
+    <div class="section">
+      <h1>Politique de confidentialité</h1>
+      <p>Cette politique décrit comment l'application <strong>Horoskop</strong> traite vos données. Nous prenons votre vie privée au sérieux.</p>
+    </div>
+
+    <div class="highlight">
+      ✦ Horoskop ne collecte aucune donnée personnelle sur ses serveurs. Toutes vos informations restent sur votre appareil, à l'exception des appels nécessaires aux services d'IA tiers décrits ci-dessous.
+    </div>
+
+    <h2>Données traitées</h2>
+    <p><strong>Photos</strong><br>
+    Lorsque vous générez une carte, votre photo est envoyée temporairement aux services d'IA suivants :</p>
+    <ul>
+      <li><strong>Anthropic (Claude)</strong> — pour analyser votre expression et générer le texte de la carte. Anthropic ne conserve pas les images envoyées via l'API. Politique : <a href="https://www.anthropic.com/legal/privacy" style="color:#7c3aed;">anthropic.com/legal/privacy</a></li>
+      <li><strong>Replicate</strong> (optionnel) — pour générer une illustration artistique basée sur votre visage. Politique : <a href="https://replicate.com/privacy" style="color:#7c3aed;">replicate.com/privacy</a></li>
+    </ul>
+    <p>Votre photo originale n'est jamais stockée sur des serveurs Horoskop.</p>
+
+    <h2>Clés API</h2>
+    <p>Vos clés API Anthropic et Replicate sont stockées uniquement en local sur votre appareil (stockage local du navigateur). Elles ne sont jamais transmises à Horoskop.</p>
+
+    <h2>Cartes générées</h2>
+    <p>Les cartes générées (texte + illustration redimensionnée) sont stockées localement sur votre appareil dans la mémoire de l'application. Elles ne quittent pas votre appareil, sauf si vous choisissez de les partager manuellement.</p>
+
+    <h2>Données non collectées</h2>
+    <p>Horoskop ne collecte pas :</p>
+    <ul>
+      <li>Nom, email, ou toute information d'identification</li>
+      <li>Localisation géographique</li>
+      <li>Historique d'utilisation ou statistiques de comportement</li>
+      <li>Données biométriques permanentes</li>
+    </ul>
+
+    <h2>Partage de données</h2>
+    <p>Aucune donnée n'est vendue, louée ou transmise à des tiers à des fins publicitaires ou commerciales.</p>
+
+    <h2>Mineurs</h2>
+    <p>L'application n'est pas destinée aux enfants de moins de 13 ans. Nous ne collectons sciemment aucune donnée provenant de mineurs.</p>
+
+    <h2>Modifications</h2>
+    <p>Cette politique peut être mise à jour. La date de dernière modification est indiquée en bas de page. L'utilisation continue de l'application après modification vaut acceptation.</p>
+
+    <h2>Contact</h2>
+    <p class="contact">Pour toute question : <a href="mailto:contact@konstruct.ca">contact@konstruct.ca</a></p>
+
+  </div>
+
+  <!-- ══════════ ENGLISH ══════════ -->
+  <div class="en-content">
+
+    <div class="section">
+      <h1>Privacy Policy</h1>
+      <p>This policy describes how the <strong>Horoskop</strong> application handles your data. We take your privacy seriously.</p>
+    </div>
+
+    <div class="highlight">
+      ✦ Horoskop does not collect any personal data on its own servers. All your information stays on your device, except for calls to the third-party AI services described below.
+    </div>
+
+    <h2>Data Processed</h2>
+    <p><strong>Photos</strong><br>
+    When you generate a card, your photo is temporarily sent to the following AI services:</p>
+    <ul>
+      <li><strong>Anthropic (Claude)</strong> — to analyze your expression and generate the card text. Anthropic does not retain images sent via the API. Policy: <a href="https://www.anthropic.com/legal/privacy" style="color:#7c3aed;">anthropic.com/legal/privacy</a></li>
+      <li><strong>Replicate</strong> (optional) — to generate an artistic illustration based on your face. Policy: <a href="https://replicate.com/privacy" style="color:#7c3aed;">replicate.com/privacy</a></li>
+    </ul>
+    <p>Your original photo is never stored on Horoskop servers.</p>
+
+    <h2>API Keys</h2>
+    <p>Your Anthropic and Replicate API keys are stored locally on your device only (browser local storage). They are never transmitted to Horoskop.</p>
+
+    <h2>Generated Cards</h2>
+    <p>Generated cards (text + resized illustration) are stored locally on your device in the app's storage. They do not leave your device unless you choose to share them manually.</p>
+
+    <h2>Data Not Collected</h2>
+    <p>Horoskop does not collect:</p>
+    <ul>
+      <li>Name, email, or any identifying information</li>
+      <li>Geographic location</li>
+      <li>Usage history or behavioral analytics</li>
+      <li>Permanent biometric data</li>
+    </ul>
+
+    <h2>Data Sharing</h2>
+    <p>No data is sold, rented, or shared with third parties for advertising or commercial purposes.</p>
+
+    <h2>Children</h2>
+    <p>The application is not intended for children under 13. We do not knowingly collect data from minors.</p>
+
+    <h2>Changes</h2>
+    <p>This policy may be updated. The last modification date is shown at the bottom of this page. Continued use of the app after changes constitutes acceptance.</p>
+
+    <h2>Contact</h2>
+    <p class="contact">For any questions: <a href="mailto:contact@konstruct.ca">contact@konstruct.ca</a></p>
+
+  </div>
+
+  <hr>
+  <p class="updated">Dernière mise à jour / Last updated: 2026-04-16 — Konstruct × Atelier</p>
+
+</div>
+
+<script>
+function setLang(l) {
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent.toLowerCase().startsWith(l === 'fr' ? 'f' : 'e')));
+  document.querySelector('.fr-content').classList.toggle('active', l === 'fr');
+  document.querySelector('.en-content').classList.toggle('active', l === 'en');
+}
+</script>
+</body>
+</html>
